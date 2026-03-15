@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes:
+    light --default,
+    dark,
+    cupcake;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Noto Sans", sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+header .top-strip {
+  border-top: 1px solid rgba(0, 0, 0, 0.1, green, blue, alpha);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1, green, blue, alpha);
+}
+
+@theme {
+  --color-primary: #ff5252;
+  --color-secondary: #111827;
+  --color-accent: #22c55e;
+}
+
+.link:hover {
+  color: #ff5252;
+}
